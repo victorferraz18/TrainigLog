@@ -1,0 +1,6 @@
+{
+  "name": "CalisLog",
+  "description": "Aplicação mobile-first offline (PWA) de registro de treinos focada em calistenia, treinamento de força e isometria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
